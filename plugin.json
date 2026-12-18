@@ -1,0 +1,17 @@
+{
+  "name": "fnt-sms-brandname-failover-router",
+  "displayName": "Thiết kế định tuyến dự phòng OTP đa kênh (ZNS -> SMS Brandname -> Voice)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnt-sms-brandname-failover-router",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Thiết kế định tuyến dự phòng OTP đa kênh (ZNS -> SMS Brandname -> Voice) - Thiết kế bộ định tuyến gửi mã OTP đa kênh thông minh | AI Skill Fintech Việt Nam",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnt-sms-brandname-failover-router cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnt-sms-brandname-failover-router"
+  ]
+}
